@@ -5,3 +5,5 @@ These features are ideas which will be added at a later date
 * Attachments
 * Split blog posts accross multiple blogs
 * Pin a blog post forever or only on condition
+* Blog Post History
+* Post an article on multiple blogs
