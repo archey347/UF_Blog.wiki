@@ -7,4 +7,4 @@ The main focus of this version is to get a working blog system with some advance
 
 These are features which are going to be added at a later date.
 
-[https://github.com/archey347/userfrosting-blog/wiki/Future-Features](Future Features)
+[Future Features](https://github.com/archey347/userfrosting-blog/wiki/Future-Features)
